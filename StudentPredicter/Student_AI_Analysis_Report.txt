@@ -1,0 +1,9 @@
+=========================================
+STUDENT AI PERFORMANCE REPORT
+=========================================
+Study Hours: 6.0 hrs/day
+Attendance: 89.0%
+Quiz Average: 90.0 Marks
+Assignments: 7.0/10
+AI PREDICTED STATUS: Pass
+Success Score: 89.20%
